@@ -1,0 +1,50 @@
+[
+  {
+    "File": "Sarabun/Sarabun-Regular.ttf",
+    "Sha256": "226d4f368fbc0457990ddef2692679badfd2c1a4e89e5ac4d43c10ba7743b2f1"
+  },
+  {
+    "File": "Sarabun/Sarabun-Bold.ttf",
+    "Sha256": "d38308ca27d067b9a1b79006337c1f9a66c29aa016d96a9d88d3801da7fa83b9"
+  },
+  {
+    "File": "Sarabun/Sarabun-Italic.ttf",
+    "Sha256": "595a968e97a8b8179a6bde2d74d4f91b11475dcfb6cf270037d76d8ed71160ea"
+  },
+  {
+    "File": "Sarabun/Sarabun-BoldItalic.ttf",
+    "Sha256": "5ef1b930f9a3afed5ec83374b5617cad3a89d91a8fc5e372dc028c2aa2950f8d"
+  },
+  {
+    "File": "Lato/Lato-Regular.ttf",
+    "Sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251"
+  },
+  {
+    "File": "Lato/Lato-Bold.ttf",
+    "Sha256": "8a0aace75d33794eece4b28187bfc1df0bbd2888b5d8a56e01788c8d65d16be1"
+  },
+  {
+    "File": "Lato/Lato-Italic.ttf",
+    "Sha256": "e399c44efe1387100531d26c7e4800c5d12251b890d6654a3098c7c679cb1786"
+  },
+  {
+    "File": "Lato/Lato-BoldItalic.ttf",
+    "Sha256": "62c1b7f0d2e74b45960154c3520efc337b553db0961bfdc950d5618334596cc8"
+  },
+  {
+    "File": "CrimsonText/CrimsonText-Regular.ttf",
+    "Sha256": "48e6c5d5ad1d01599d374ecb817e15890d1feb3b8a3a88e527d44c90389e1f06"
+  },
+  {
+    "File": "CrimsonText/CrimsonText-Bold.ttf",
+    "Sha256": "a3a0765fc5e8d0b49b540a23aefe0184887dd79f06a0bdf4db7035cea6befa93"
+  },
+  {
+    "File": "CrimsonText/CrimsonText-Italic.ttf",
+    "Sha256": "4ed1699ac7c64e8b3d33f6bb8323c3d7206b0d7bacb9ee2d65c697e6014d29de"
+  },
+  {
+    "File": "CrimsonText/CrimsonText-BoldItalic.ttf",
+    "Sha256": "467013e913e46304760461c46661c994b2aa1769e3fbd31371026300315181b4"
+  }
+]

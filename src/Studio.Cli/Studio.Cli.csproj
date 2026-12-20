@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType></PropertyGroup><ItemGroup><ProjectReference Include="../Studio.Core/Studio.Core.csproj"/><ProjectReference Include="../Studio.Worker/Studio.Worker.csproj" ReferenceOutputAssembly="false"/></ItemGroup></Project>

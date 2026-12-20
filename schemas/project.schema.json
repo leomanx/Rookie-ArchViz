@@ -1,0 +1,317 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:rookiearchviz:project:1",
+  "title": "Gate 0 image-only Studio project",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "createdUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source": {
+      "$ref": "#/$defs/imageAsset"
+    },
+    "sourceView": {
+      "$ref": "#/$defs/sourceView"
+    },
+    "jobs": {
+      "type": "array",
+      "maxItems": 1000,
+      "items": {
+        "$ref": "#/$defs/renderJob"
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "createdUtc",
+    "updatedUtc",
+    "source",
+    "sourceView",
+    "jobs"
+  ],
+  "$defs": {
+    "imageAsset": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^(source|outputs)/[^/\\\\:]+\\.(png|jpg)$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16384
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16384
+        },
+        "colorSpace": {
+          "const": "sRGB"
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "width",
+        "height",
+        "colorSpace"
+      ]
+    },
+    "sourceView": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "sourceApp": {
+          "type": "string",
+          "minLength": 1
+        },
+        "appVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "documentFingerprint": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "viewUniqueId": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "viewKind": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "projection": {
+          "enum": [
+            "unknown",
+            "orthographic",
+            "perspective"
+          ]
+        },
+        "eye": {
+          "anyOf": [
+            {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "number"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "forward": {
+          "anyOf": [
+            {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "number"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "up": {
+          "anyOf": [
+            {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "number"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cameraUnits": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "sourceApp",
+        "appVersion",
+        "documentFingerprint",
+        "viewUniqueId",
+        "projection",
+        "eye",
+        "forward",
+        "up",
+        "cameraUnits"
+      ]
+    },
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "supportsImageInput": {
+          "type": "boolean"
+        },
+        "supportsMask": {
+          "type": "boolean"
+        },
+        "supportsSeed": {
+          "type": "boolean"
+        },
+        "supportsVideo": {
+          "type": "boolean"
+        },
+        "deterministic": {
+          "type": "boolean"
+        },
+        "outputFormats": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "png",
+              "jpeg"
+            ]
+          }
+        }
+      },
+      "required": [
+        "supportsImageInput",
+        "supportsMask",
+        "supportsSeed",
+        "supportsVideo",
+        "deterministic",
+        "outputFormats"
+      ]
+    },
+    "renderJob": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "status": {
+          "enum": [
+            "queued",
+            "running",
+            "completed",
+            "cancelled",
+            "failed"
+          ]
+        },
+        "createdUtc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "engine": {
+          "const": "mock"
+        },
+        "modelVersion": {
+          "const": "identity-v1"
+        },
+        "errorCode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "output": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/imageAsset"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "retryOf": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "capabilities": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/capabilities"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "inputHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "createdUtc",
+        "engine",
+        "modelVersion",
+        "errorCode",
+        "output",
+        "retryOf",
+        "capabilities",
+        "inputHash"
+      ]
+    }
+  }
+}

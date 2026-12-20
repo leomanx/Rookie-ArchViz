@@ -1,0 +1,93 @@
+Rookie-ArchViz Community Non-Commercial & Educational License
+สัญญาอนุญาตใช้งานเพื่อการทดลอง ศึกษา และพัฒนาแบ่งปันในชุมชน (ห้ามจำหน่ายเชิงพาณิชย์)
+================================================================================
+
+Copyright (c) 2026 Rookie-ArchViz Contributors. All rights reserved except as
+expressly granted below.
+
+--------------------------------------------------------------------------------
+ส่วนที่ 1: ข้อกำหนดและเงื่อนไขสิทธิ์การใช้งาน (ภาษาไทย)
+--------------------------------------------------------------------------------
+
+โปรเจกต์ "Rookie-ArchViz" จัดทำขึ้นเพื่อแบ่งปันให้เพื่อนสถาปนิก นักออกแบบ นักศึกษา
+และผู้สนใจ ได้ร่วมทดลองใช้งาน ศึกษาเรียนรู้ และช่วยกันพัฒนาต่อยอดเพื่อประโยชน์ของชุมชน
+โดยมีเงื่อนไขสิทธิ์การใช้งานดังต่อไปนี้:
+
+1. สิ่งที่อนุญาตให้ทำได้ (Permitted Uses)
+   1.1 อนุญาตให้ดาวน์โหลด ติดตั้ง และใช้งานซอฟต์แวร์นี้ได้ฟรี เพื่อการทดลอง การศึกษาเรียนรู้
+       การวิจัย และการนำไปใช้ประกอบการทำงานออกแบบหรือสร้างภาพจำลองทางสถาปัตยกรรม
+       (ทั้งการใช้งานส่วนบุคคล การเรียนการสอน หรือใช้งานภายในทีม/สตูดิโอออกแบบของตนเอง
+       ตราบใดที่ไม่ได้เป็นการขายตัวซอฟต์แวร์หรือเก็บค่าบริการการใช้เครื่องมือนี้จากผู้อื่น)
+   1.2 อนุญาตให้ศึกษาซอร์สโค้ด ดัดแปลง แก้ไข ปรับปรุง หรือพัฒนาฟีเจอร์ต่อยอด (Fork / Modify)
+       และนำผลงานที่ปรับปรุงแล้วกลับมาแจกจ่ายหรือแบ่งปันต่อให้ผู้อื่นใช้งานได้ฟรี
+       ภายใต้เงื่อนไขเดียวกับสัญญาอนุญาตฉบับนี้ทุกประการ (Non-Commercial Share-Alike)
+       โดยต้องคงข้อความแสดงที่มา (Attribution) และไฟล์ LICENSE ฉบับนี้ไว้ครบถ้วน
+
+2. ข้อห้ามโดยเด็ดขาด (Strictly Prohibited Commercial Uses)
+   2.1 ห้ามนำซอฟต์แวร์ ซอร์สโค้ด ไฟล์ติดตั้ง (Installer / ZIP) หรือส่วนหนึ่งส่วนใดของโปรเจกต์นี้
+       ไปจำหน่าย ขายต่อ ปล่อยเช่า เก็บค่าสมาชิก เก็บค่าดาวน์โหลด หรือเก็บค่ารับติดตั้งโปรแกรม
+   2.2 ห้ามนำซอร์สโค้ดหรือตัวโปรแกรมไปดัดแปลง ต่อยอด เปลี่ยนชื่อใหม่ (Rebrand / White-label)
+       ห่อหุ้ม (Wrapper) หรือผนวกรวมเข้ากับปลั๊กอิน ซอฟต์แวร์ บริการออนไลน์ (SaaS / Paid API Service)
+       หรือแพ็กเกจสินค้าใดๆ เพื่อนำไปขายในเชิงพาณิชย์เป็นเครื่องมือของตนเองโดยเด็ดขาด
+
+3. ข้อจำกัดความรับผิดชอบ (Disclaimer of Warranty & Liability)
+   ซอฟต์แวร์นี้แจกจ่ายในสภาพ "ตามที่เป็นอยู่" (AS IS) เพื่อการทดลองและศึกษาเท่านั้น
+   โดยไม่มีการรับประกันความถูกต้องแม่นยำของรูปทรงทางสถาปัตยกรรม มุมกล้อง สเกล หรือความเสถียรใดๆ
+   ผู้ใช้ต้องเป็นผู้ดูแล API Key และรับผิดชอบค่าใช้จ่ายที่เกิดขึ้นกับผู้ให้บริการ AI (เช่น OpenRouter)
+   รวมถึงสำรองไฟล์งานต้นฉบับ (.rvt และไฟล์รูปภาพ) ด้วยตนเอง ผู้พัฒนาไม่รับผิดชอบต่อความเสียหาย
+   ค่าใช้จ่ายส่วนเกิน หรือผลกระทบใดๆ ที่เกิดจากการใช้งานซอฟต์แวร์นี้
+
+4. สิทธิ์ของส่วนประกอบบุคคลที่สาม (Third-Party Notices)
+   - ชุดฟอนต์ที่แนบมากับโปรแกรม (Sarabun, Lato, Crimson Text) อยู่ภายใต้สัญญาอนุญาต
+     SIL Open Font License 1.1 (ดูรายละเอียดใน docs/security/FONTS.md) ห้ามแยกไฟล์ฟอนต์ไปจำหน่าย
+   - Autodesk และ Revit เป็นเครื่องหมายการค้าจดทะเบียนของ Autodesk, Inc. โปรเจกต์นี้ไม่ได้แจกจ่าย
+     ไฟล์ไลบรารี (DLL) ของ Autodesk และไม่มีความเกี่ยวข้องหรือได้รับการรับรองอย่างเป็นทางการจาก Autodesk
+
+--------------------------------------------------------------------------------
+PART 2: TERMS AND CONDITIONS (ENGLISH)
+--------------------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+Rookie-ArchViz (the "Software" and its source code and documentation) to use,
+study, modify, improve, and redistribute the Software ONLY under the following
+strictly non-commercial conditions:
+
+1. PERMITTED USES (EXPERIMENTATION, EDUCATION, WORKFLOW & FREE COMMUNITY SHARING)
+   a) You may download, install, and run the Software free of charge for
+      testing, personal learning, academic/educational use, research, and
+      in-house architectural visualization workflows (provided the Software
+      itself is never sold, sublicensed, or offered as a paid service).
+   b) You may study, fork, modify, and improve the source code, and you may
+      publicly redistribute unmodified or modified versions FREE OF CHARGE,
+      provided that:
+      - Clear attribution to "Rookie-ArchViz" is retained;
+      - This LICENSE notice is included intact in all copies and derivative
+        repositories/packages; and
+      - Any derivative work or redistribution is shared free of charge under
+        these exact same non-commercial terms (Non-Commercial Share-Alike).
+
+2. STRICT PROHIBITION ON COMMERCIAL SALE & COMMERCIAL DERIVATIVES
+   a) NO SALE OF THE SOFTWARE: You may NOT sell, license for a fee, rent, lease,
+      paywall, charge installation/support fees for, or otherwise monetize the
+      Software, its binaries, or its source code.
+   b) NO COMMERCIAL DERIVATIVES OR REBRANDED PRODUCTS: You may NOT modify,
+      extend, build upon, rebrand, white-label, wrap, or embed any part of the
+      Software or its source code to sell, monetize, or offer as your own
+      commercial product, paid Revit add-in, paid plugin, paid courseware bundle,
+      or paid hosted/SaaS tool.
+
+3. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, ARCHITECTURAL/GEOMETRIC ACCURACY, AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+   FOR ANY CLAIM, API USAGE CHARGES, DATA LOSS, OR OTHER DAMAGES ARISING FROM,
+   OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE.
+
+4. THIRD-PARTY ASSETS & TRADEMARKS
+   - Bundled fonts (Sarabun, Lato, Crimson Text) are licensed separately under
+     the SIL Open Font License 1.1 (see docs/security/FONTS.md).
+   - Autodesk and Revit are registered trademarks or trademarks of Autodesk, Inc.
+     No Autodesk binaries are distributed with this project, and this project is
+     not affiliated with, endorsed, or sponsored by Autodesk, Inc.

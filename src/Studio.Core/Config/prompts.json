@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "options": {
+    "operation": [
+      { "id": "material_study", "label": "Material study", "fragment": "Create an architectural material and lighting study from the reference image." },
+      { "id": "lighting_only", "label": "Lighting only", "fragment": "Change only illumination, exposure and atmospheric light; retain existing finishes and visual composition." },
+      { "id": "refine", "label": "Refine selected result", "fragment": "Refine the selected result with targeted visual improvements while retaining its recognizable content." },
+      { "id": "concept", "label": "Creative concept", "fragment": "Develop an architectural concept study from the reference image. Label this as a concept rather than an accurate design rendering." }
+    ],
+    "scene": [
+      { "id": "auto", "label": "Auto from image", "fragment": "" },
+      { "id": "interior", "label": "Interior", "fragment": "Treat the scene as an architectural interior." },
+      { "id": "exterior", "label": "Exterior", "fragment": "Treat the scene as an architectural exterior." },
+      { "id": "aerial", "label": "Aerial", "fragment": "Treat the scene as an aerial architectural view." },
+      { "id": "detail", "label": "Architectural detail", "fragment": "Focus on the architectural detail visible in the reference." },
+      { "id": "masterplan", "label": "Masterplan", "fragment": "Treat the scene as a masterplan visualization." }
+    ],
+    "architecture": [
+      { "id": "preserve", "label": "Preserve original", "fragment": "Preserve the original architectural language and design intent." },
+      { "id": "contemporary", "label": "Contemporary", "fragment": "Use a refined contemporary architectural expression through finishes and detailing." },
+      { "id": "minimalist", "label": "Minimalist", "fragment": "Use clean lines, restrained details and visual simplicity." },
+      { "id": "modernist", "label": "Modernist", "fragment": "Emphasize functional composition and rational modernist detailing." },
+      { "id": "tropical_modern", "label": "Tropical Modern", "fragment": "Use tropical modern materials and a strong relationship with daylight and landscape." },
+      { "id": "brutalist", "label": "Brutalist", "fragment": "Emphasize exposed concrete and honest, monolithic material character." },
+      { "id": "japanese", "label": "Japanese Minimalism", "fragment": "Use restrained Japanese-inspired textures and quiet simplicity." },
+      { "id": "scandinavian", "label": "Scandinavian", "fragment": "Use light natural materials and functional Scandinavian simplicity." },
+      { "id": "japandi", "label": "Japandi", "fragment": "Combine Japanese restraint with Scandinavian warmth." },
+      { "id": "mid_century", "label": "Mid-century Modern", "fragment": "Use timeless mid-century proportions, warm wood and understated detailing." },
+      { "id": "industrial", "label": "Industrial", "fragment": "Use raw material expression and exposed structural character where appropriate." },
+      { "id": "biophilic", "label": "Biophilic", "fragment": "Emphasize a visual connection between architecture and nature." },
+      { "id": "high_tech", "label": "High-tech", "fragment": "Use precise detailing and technologically advanced material expression." },
+      { "id": "neo_futurism", "label": "Neo-futurism", "fragment": "Use a fluid and technologically expressive architectural language." },
+      { "id": "classical", "label": "Classical", "fragment": "Use formal composition, balanced proportions and classical detailing." },
+      { "id": "art_deco", "label": "Art Deco", "fragment": "Use refined geometry, rhythmic composition and elegant Art Deco detailing." }
+    ],
+    "mood": [
+      { "id": "neutral", "label": "Neutral", "fragment": "" },
+      { "id": "serene", "label": "Calm and serene", "fragment": "Create a calm, quiet and contemplative atmosphere." },
+      { "id": "cozy", "label": "Warm and cozy", "fragment": "Create a warm, intimate and comfortable atmosphere." },
+      { "id": "welcoming", "label": "Welcoming", "fragment": "Create an inviting and approachable atmosphere." },
+      { "id": "luxury", "label": "Understated luxury", "fragment": "Create a refined and sophisticated atmosphere of understated luxury." },
+      { "id": "corporate", "label": "Premium corporate", "fragment": "Create a professional, polished and prestigious atmosphere." },
+      { "id": "timeless", "label": "Timeless", "fragment": "Create understated elegance and timeless character." },
+      { "id": "monumental", "label": "Monumental", "fragment": "Emphasize the powerful spatial presence of the architecture." },
+      { "id": "dramatic", "label": "Dramatic", "fragment": "Create a visually striking and emotionally dramatic atmosphere." },
+      { "id": "energetic", "label": "Energetic", "fragment": "Create a vibrant and lively atmosphere." },
+      { "id": "ethereal", "label": "Ethereal", "fragment": "Create a delicate, dreamlike and atmospheric quality." },
+      { "id": "futuristic", "label": "Futuristic", "fragment": "Create an innovative and technologically advanced atmosphere." },
+      { "id": "zen", "label": "Zen", "fragment": "Create a peaceful, balanced and meditative atmosphere." },
+      { "id": "rustic", "label": "Rustic", "fragment": "Create an authentic, grounded and organic atmosphere." },
+      { "id": "playful", "label": "Playful", "fragment": "Create a cheerful and informal atmosphere with restrained expression." }
+    ],
+    "tone": [
+      { "id": "natural", "label": "Natural balanced", "fragment": "Use natural balanced color grading without changing actual material colors.", "palette": ["#F5F2EC", "#D8D2C8", "#A7A199", "#777975", "#323A3E"] },
+      { "id": "warm", "label": "Warm neutral", "fragment": "Apply warm neutral color grading with balanced highlights and soft shadows; retain material identities.", "palette": ["#F0E5D4", "#D4BEA3", "#B4997D", "#96775D", "#624D3F"] },
+      { "id": "cool", "label": "Cool neutral", "fragment": "Apply subtle cool neutral color grading; retain material identities.", "palette": ["#EDF2F4", "#C7D2D9", "#9BAEB8", "#617786", "#2D414D"] },
+      { "id": "earth", "label": "Earth tone", "fragment": "Apply muted earth-tone color grading; retain material identities.", "palette": ["#EFE0C6", "#D5BA91", "#B48560", "#8D5E43", "#4F493E"] },
+      { "id": "pastel", "label": "Muted pastel", "fragment": "Apply a gentle muted pastel color grade; retain material identities.", "palette": ["#F3E9E7", "#D8C8C7", "#B9C9C5", "#A8B5C1", "#797F91"] },
+      { "id": "mono", "label": "Monochromatic", "fragment": "Use monochromatic presentation color grading.", "palette": ["#F1F1EF", "#C9C9C6", "#999A98", "#5D605F", "#242728"] },
+      { "id": "desaturated", "label": "Soft desaturated", "fragment": "Use soft desaturated color grading with controlled contrast.", "palette": ["#EAE9E4", "#CBC9BE", "#ABAFA7", "#818E8A", "#5C6664"] },
+      { "id": "contrast", "label": "High contrast", "fragment": "Use a high-contrast photographic color grade without losing architectural detail.", "palette": ["#FFFFFF", "#D9D5CC", "#A4A49C", "#4A4D4C", "#171B1D"] },
+      { "id": "dark", "label": "Moody dark", "fragment": "Use a dark, moody photographic grade while keeping architecture legible.", "palette": ["#A99A8D", "#746E6B", "#4D5155", "#30353D", "#171E27"] },
+      { "id": "teal_orange", "label": "Cinematic teal and orange", "fragment": "Apply restrained teal-and-orange cinematic color grading without changing material assignments.", "palette": ["#DDB17A", "#C07A4B", "#547D82", "#2C5863", "#1C3039"] },
+      { "id": "bright", "label": "Bright and airy", "fragment": "Use a bright, airy grade with retained highlight detail.", "palette": ["#FFFFFF", "#F4F1E9", "#E7DED2", "#CBD8D6", "#A9BFC0"] }
+    ],
+    "lighting": [
+      { "id": "preserve", "label": "Preserve original", "fragment": "" },
+      { "id": "soft", "label": "Soft daylight", "fragment": "Use soft natural daylight and realistic bounce light." },
+      { "id": "morning", "label": "Morning", "fragment": "Use gentle morning sunlight and natural shadow direction." },
+      { "id": "midday", "label": "Midday", "fragment": "Use clear midday daylight with controlled exposure." },
+      { "id": "golden", "label": "Golden hour", "fragment": "Use warm golden-hour sunlight with long soft shadows." },
+      { "id": "blue", "label": "Blue hour", "fragment": "Use cool blue-hour ambient light with restrained interior glow." },
+      { "id": "overcast", "label": "Overcast", "fragment": "Use diffuse overcast daylight and soft shadow transitions." },
+      { "id": "night", "label": "Night", "fragment": "Use a night scene with believable artificial lighting and visible architectural detail." },
+      { "id": "artificial", "label": "Artificial lighting", "fragment": "Use realistic architectural artificial lighting with balanced exposure." },
+      { "id": "studio", "label": "Studio lighting", "fragment": "Use controlled studio lighting that reveals the architectural form." },
+      { "id": "diffused", "label": "Soft diffused light", "fragment": "Use soft diffused lighting with gentle shadow transitions." },
+      { "id": "directional", "label": "Hard directional light", "fragment": "Use hard directional lighting with clear shadow direction and readable details." },
+      { "id": "indirect", "label": "Indirect lighting", "fragment": "Emphasize realistic indirect illumination and light bounce." },
+      { "id": "natural_interior", "label": "Natural interior lighting", "fragment": "Use believable natural light entering the existing interior openings." },
+      { "id": "chiaroscuro", "label": "Dramatic chiaroscuro", "fragment": "Use carefully controlled chiaroscuro lighting while retaining architectural legibility." }
+    ],
+    "visualization": [
+      { "id": "as_source", "label": "As source", "fragment": "" },
+      { "id": "photo", "label": "Photorealistic", "fragment": "Render as realistic architectural photography with plausible surfaces and restrained post-processing." },
+      { "id": "editorial", "label": "Editorial photography", "fragment": "Use a refined architectural magazine photography style." },
+      { "id": "cinematic", "label": "Cinematic", "fragment": "Use cinematic architectural visualization with controlled atmosphere and contrast." },
+      { "id": "competition", "label": "Competition render", "fragment": "Use a clear, persuasive architectural competition rendering style." },
+      { "id": "conceptual", "label": "Conceptual", "fragment": "Use a conceptual architectural illustration style." },
+      { "id": "clay", "label": "Clay render", "fragment": "Use a neutral clay-model visualization focused on form and massing." },
+      { "id": "collage", "label": "Architectural collage", "fragment": "Use a layered architectural paper collage style." },
+      { "id": "watercolor", "label": "Watercolor", "fragment": "Use a professional architectural watercolor illustration style." },
+      { "id": "sketch", "label": "Architectural sketch", "fragment": "Use a hand-drawn architectural sketch style." }
+    ],
+    "environment": [
+      { "id": "preserve", "label": "Preserve existing", "fragment": "Preserve the environmental context visible in the reference." },
+      { "id": "urban", "label": "Urban", "fragment": "Use a plausible urban setting around the architecture." },
+      { "id": "suburban", "label": "Suburban", "fragment": "Use a plausible suburban setting around the architecture." },
+      { "id": "tropical", "label": "Tropical landscape", "fragment": "Use a restrained tropical landscape setting." },
+      { "id": "forest", "label": "Forest", "fragment": "Use a natural forest setting where the reference permits it." },
+      { "id": "coastal", "label": "Coastal", "fragment": "Use a plausible coastal setting." },
+      { "id": "mountain", "label": "Mountain", "fragment": "Use a plausible mountain setting around the architecture." },
+      { "id": "courtyard", "label": "Courtyard", "fragment": "Emphasize the existing courtyard setting." },
+      { "id": "desert", "label": "Desert", "fragment": "Use a plausible desert setting around the architecture." }
+    ],
+    "materials": [
+      { "id": "preserve", "label": "Preserve original", "fragment": "" },
+      { "id": "timber", "label": "Natural timber", "fragment": "Use natural timber finishes where material changes are allowed.", "palette": ["#E6D2B2", "#C9A779", "#A97D50", "#79573A", "#ECE9DF"] },
+      { "id": "concrete", "label": "Exposed concrete", "fragment": "Use exposed concrete finishes where material changes are allowed.", "palette": ["#E5E3DF", "#C9C8C4", "#A8A9A6", "#777B7C", "#4D5254"] },
+      { "id": "stone", "label": "Natural stone", "fragment": "Use natural stone finishes where material changes are allowed.", "palette": ["#EEE9DD", "#D7CCB7", "#B6AB96", "#8E877A", "#5F5E59"] },
+      { "id": "brick", "label": "Brick", "fragment": "Use restrained brick finishes where material changes are allowed.", "palette": ["#E8D5C1", "#CB9C7B", "#A76A50", "#7C4C3E", "#D5CEBF"] },
+      { "id": "metal_glass", "label": "Metal and glass", "fragment": "Use refined metal and glass finishes where material changes are allowed.", "palette": ["#E2E9E9", "#B0C4C6", "#778F98", "#4C626C", "#283A43"] }
+    ],
+    "freedom": [
+      { "id": "strict", "label": "Strict preservation", "fragment": "Keep the original camera, framing, perspective, massing, proportions, floor count, facade rhythm, structural elements and all door and window openings. Do not add or remove architectural elements." },
+      { "id": "enhance", "label": "Visual enhancement", "fragment": "Keep the original camera, massing and openings; allow restrained changes to materials, light and presentation." },
+      { "id": "explore", "label": "Design exploration", "fragment": "Allow visible design exploration while retaining recognizable reference geometry and composition." },
+      { "id": "free", "label": "Free interpretation", "fragment": "Allow a free architectural interpretation of the reference; treat the result as a concept, not a faithful rendering." }
+    ],
+    "typology": [
+      { "id": "auto", "label": "Auto from image", "fragment": "" },
+      { "id": "residential", "label": "Residential", "fragment": "Present the project as residential architecture." },
+      { "id": "pbsa", "label": "PBSA", "fragment": "Present the project as purpose-built student accommodation." },
+      { "id": "hospitality", "label": "Hospitality", "fragment": "Present the project as hospitality architecture." },
+      { "id": "office", "label": "Office", "fragment": "Present the project as a workplace or office." },
+      { "id": "retail", "label": "Retail", "fragment": "Present the project as retail architecture." },
+      { "id": "healthcare", "label": "Healthcare", "fragment": "Present the project as healthcare architecture." },
+      { "id": "cultural", "label": "Cultural", "fragment": "Present the project as cultural architecture." },
+      { "id": "data_center", "label": "Data center", "fragment": "Present the project as data center architecture." },
+      { "id": "mixed_use", "label": "Mixed-use", "fragment": "Present the project as mixed-use architecture." }
+    ],
+    "weather": [
+      { "id": "preserve", "label": "Preserve existing", "fragment": "" },
+      { "id": "clear", "label": "Clear", "fragment": "Use clear weather conditions." },
+      { "id": "cloudy", "label": "Cloudy", "fragment": "Use cloudy weather conditions." },
+      { "id": "rainy", "label": "Rainy", "fragment": "Use believable rainy weather without obscuring the architecture." },
+      { "id": "foggy", "label": "Foggy", "fragment": "Use light fog while keeping architectural details visible." },
+      { "id": "hazy", "label": "Hazy", "fragment": "Use subtle atmospheric haze." },
+      { "id": "snow", "label": "Snow", "fragment": "Use a plausible snowy setting." }
+    ],
+    "season": [
+      { "id": "preserve", "label": "Preserve existing", "fragment": "" },
+      { "id": "summer", "label": "Summer", "fragment": "Use a summer seasonal atmosphere." },
+      { "id": "spring", "label": "Spring", "fragment": "Use a spring seasonal atmosphere." },
+      { "id": "autumn", "label": "Autumn", "fragment": "Use an autumn seasonal atmosphere." },
+      { "id": "winter", "label": "Winter", "fragment": "Use a winter seasonal atmosphere." },
+      { "id": "tropical", "label": "Tropical", "fragment": "Use a tropical seasonal atmosphere." }
+    ],
+    "landscape": [
+      { "id": "preserve", "label": "Preserve existing", "fragment": "" },
+      { "id": "minimal", "label": "Minimal", "fragment": "Keep landscape treatment minimal and restrained." },
+      { "id": "lush_tropical", "label": "Lush tropical", "fragment": "Use lush tropical planting where landscape changes are allowed." },
+      { "id": "formal", "label": "Formal garden", "fragment": "Use a formal garden landscape composition." },
+      { "id": "naturalistic", "label": "Naturalistic", "fragment": "Use naturalistic planting and soft landscape edges." },
+      { "id": "urban_green", "label": "Urban greenery", "fragment": "Use restrained urban greenery integrated with the architecture." }
+    ],
+    "entourage": [
+      { "id": "none", "label": "None", "fragment": "Do not add people, vehicles or entourage." },
+      { "id": "minimal", "label": "Minimal", "fragment": "Add only a few unobtrusive people for scale." },
+      { "id": "moderate", "label": "Moderate", "fragment": "Add a moderate amount of believable entourage without obscuring architecture." },
+      { "id": "active", "label": "Active", "fragment": "Show active but plausible human use of the space." }
+    ],
+    "occupancy": [
+      { "id": "preserve", "label": "Preserve existing", "fragment": "" },
+      { "id": "empty", "label": "Empty", "fragment": "Show the space without occupants." },
+      { "id": "residential", "label": "Residential life", "fragment": "Show believable residential activity where permitted." },
+      { "id": "office", "label": "Office activity", "fragment": "Show believable office activity where permitted." },
+      { "id": "public", "label": "Public activity", "fragment": "Show believable public activity where permitted." }
+    ],
+    "camera": [
+      { "id": "preserve", "label": "Preserve original", "fragment": "" },
+      { "id": "eye_level", "label": "Eye-level", "fragment": "Use an eye-level architectural camera." },
+      { "id": "wide", "label": "Wide-angle", "fragment": "Use a restrained wide-angle architectural view without excessive distortion." },
+      { "id": "aerial", "label": "Aerial", "fragment": "Use an aerial architectural camera." },
+      { "id": "detail", "label": "Architectural detail", "fragment": "Use a close architectural detail framing." }
+    ],
+    "post_processing": [
+      { "id": "natural", "label": "Natural", "fragment": "" },
+      { "id": "film", "label": "Film look", "fragment": "Use restrained film-like post-processing." },
+      { "id": "hdr", "label": "HDR", "fragment": "Use subtle HDR processing while keeping highlights natural." },
+      { "id": "soft", "label": "Soft contrast", "fragment": "Use soft contrast in post-processing." },
+      { "id": "high", "label": "High contrast", "fragment": "Use high contrast post-processing without losing detail." }
+    ],
+    "detail": [
+      { "id": "standard", "label": "Standard", "fragment": "" },
+      { "id": "conceptual", "label": "Conceptual", "fragment": "Keep detail at a conceptual presentation level." },
+      { "id": "high", "label": "High detail", "fragment": "Show high material and construction detail where visible in the reference." }
+    ]
+  },
+  "quickPresets": [
+    { "id": "editorial", "label": "Architectural Editorial", "selections": { "mood": "timeless", "tone": "natural", "lighting": "soft", "visualization": "editorial" } },
+    { "id": "hospitality", "label": "Luxury Hospitality", "selections": { "mood": "luxury", "tone": "warm", "lighting": "golden", "visualization": "photo" } },
+    { "id": "minimalism", "label": "Quiet Minimalism", "selections": { "mood": "serene", "tone": "desaturated", "lighting": "overcast", "visualization": "editorial" } },
+    { "id": "tropical", "label": "Tropical Retreat", "selections": { "mood": "serene", "tone": "earth", "lighting": "morning", "visualization": "photo" } },
+    { "id": "corporate", "label": "Premium Corporate", "selections": { "mood": "corporate", "tone": "cool", "lighting": "blue", "visualization": "photo" } },
+    { "id": "cinematic", "label": "Cinematic Architecture", "selections": { "mood": "dramatic", "tone": "dark", "lighting": "golden", "visualization": "cinematic" } },
+    { "id": "competition", "label": "Competition Board", "selections": { "mood": "monumental", "tone": "desaturated", "lighting": "overcast", "visualization": "competition" } },
+    { "id": "massing", "label": "Conceptual Massing", "selections": { "mood": "serene", "tone": "mono", "lighting": "studio", "visualization": "clay" } },
+    { "id": "urban_night", "label": "Urban Nightscape", "selections": { "mood": "energetic", "tone": "cool", "lighting": "night", "visualization": "cinematic" } },
+    { "id": "residential", "label": "Residential Lifestyle", "selections": { "mood": "cozy", "tone": "warm", "lighting": "morning", "visualization": "photo" } },
+    { "id": "technical", "label": "Technical Visualization", "selections": { "mood": "neutral", "tone": "natural", "lighting": "soft", "visualization": "photo" } },
+    { "id": "data_center", "label": "Data Center Presentation", "selections": { "mood": "corporate", "tone": "cool", "lighting": "soft", "visualization": "photo" } }
+  ]
+}

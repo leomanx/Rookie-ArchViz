@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType></PropertyGroup><ItemGroup><ProjectReference Include="../Studio.Contracts/Studio.Contracts.csproj" /><ProjectReference Include="../Studio.Providers.Mock/Studio.Providers.Mock.csproj" /></ItemGroup></Project>

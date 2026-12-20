@@ -1,0 +1,30 @@
+# Build outputs
+**/bin/
+**/bin-isolated/
+**/obj/
+
+# Local test/packaging/dev artifacts & backups
+.artifacts/
+*.log
+
+# IDE & user-specific settings
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+.idea/
+
+# Secrets, keys, and environment files (NEVER commit API keys)
+*.key
+*.secret
+*.dpapi
+.env
+.env.*
+*openrouter*key*
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
